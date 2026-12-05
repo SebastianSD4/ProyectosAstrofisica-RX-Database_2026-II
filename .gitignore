@@ -1,2 +1,6 @@
 /env
 .ipynb_checkpoints/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.vscode/
